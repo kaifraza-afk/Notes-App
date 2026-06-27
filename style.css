@@ -1,0 +1,42 @@
+body {
+    font-family: sans-serif;
+    background: rgb(55, 53, 53); 
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+    padding: 20px;
+}
+
+#form-container {
+    background:rgb(34, 34, 22);
+    padding: 20px;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 450px;  
+    display: flex;
+    flex-direction: column;  
+    gap: 10px;  
+}
+
+input, textarea {
+    height:30px;
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 80px;  
+    resize: none; 
+}
+
+button {
+    padding: 10px;
+    background: rgb(112, 103, 53); 
+    color: white;
+    border: none;
+    border-radius:2px;
+    cursor: pointer; 
+}
